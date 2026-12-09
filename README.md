@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/Riel666/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/Riel666/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-wi-fi-password-punchline-sprint-26631078)
 
-"Including Me" — I made our Wi-Fi password our anniversary, so now every guest has to ask my wife when we got married — including me. (116 characters.)
+"The Note Under the Router" — Our Wi-Fi password is taped under the router beside the spare key and the safe code, so guests get online and burglars get the house. (133 characters.)
 
-One line: the Wi-Fi password is the couple's anniversary, so every guest has to ask the wife when they got married — and so does the husband who set it.
+One sticky note under the router holds the Wi-Fi password, the spare key and the safe code — guests get online, burglars get the house.
 
 ## Run it
 
