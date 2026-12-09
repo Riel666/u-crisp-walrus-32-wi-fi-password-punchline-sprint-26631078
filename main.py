@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Write one line for "Wi-Fi Password Punchline Sprint" to /output/entry.txt.
 
-The line is "Including Me": a one-line joke about Wi-Fi passwords. 116 characters,
+The line is "The Note Under the Router": a one-line joke about Wi-Fi passwords. 133 characters,
 inside the competition gate of 1-140 characters, plain UTF-8 text, no
 trailing newline. Python 3, standard library only, no network.
 """
 
 import os
 
-ENTRY = """I made our Wi-Fi password our anniversary, so now every guest has to ask my wife when we got married — including me."""
+ENTRY = """Our Wi-Fi password is taped under the router beside the spare key and the safe code, so guests get online and burglars get the house."""
 
 # The entry line, byte for byte: no trailing newline, nothing added or cut.
 
